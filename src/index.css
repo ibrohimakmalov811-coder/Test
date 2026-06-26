@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* nav styles */
+
+nav {
+    background-color: black;
+    color: #fff;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.cart-button {
+    background-color: orange;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 30px;
+    cursor: pointer;
+}
+
+.cart-button:hover{
+}
+
+.hero {
+    padding: 100px 0;
+    background-color: rgb(237, 110, 18);
+}
+
+.hero-text {
+    text-align: center;
+    color: white;
+}
+
+/* birinchi-section  */
+
+
+.product-section {
+    padding: 50px 0;
+
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0;
+
+}
+
+.product-image {
+    background-color: rgb(235, 232, 232);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.product-image img {
+    width: 400px;
+    height: 400px
+}
+
+.overline {
+    color: orange;
+}
+
+.product-title {
+    color: black;
+    font-size: 35px;
+    max-width: 250px;
+    padding: 20px 0;
+}
+
+.product-description {
+    color: gray;
+    max-width: 400px;
+    padding-bottom: 20px;
+    line-height: 2;       
+}
+
+.see-product-button {
+    background-color: rgb(237, 110, 18);
+    color: white;
+
+    border: none;
+    padding: 20px 50px;
+    cursor: pointer;
+}
+
+/* ikkinchi section styles */
+
+
+
+.product-section2 {
+    padding: 50px 0;
+
+}
+
+.product2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0;
+
+}
+
+.product-image {
+    background-color: rgb(235, 232, 232);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.product-image img {
+    width: 400px;
+    height: 400px
+}
+
+.overline {
+    color: orange;
+}
+
+.product-title {
+    color: black;
+    font-size: 35px;
+    max-width: 250px;
+    padding: 20px 0;
+}
+
+.product-description {
+    color: gray;
+    max-width: 400px;
+    padding-bottom: 20px;
+}
+
+.see-product-button {
+    background-color: rgb(237, 110, 18);
+    color: white;
+
+    border: none;
+    padding: 20px 50px;
+    cursor: pointer;
+}
